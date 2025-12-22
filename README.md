@@ -44,6 +44,34 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
+## Bot usage
+
+1. Create a Telegram bot and get the token from @BotFather.
+2. Create a `.env` file in the project root containing:
+
+```env
+BOT_TOKEN=your_telegram_bot_token_here
+PORT=3000
+```
+
+3. Run the bot in dev mode:
+
+```bash
+$ npm install
+$ npm run start:dev
+```
+
+4. Commands and interactions implemented in this demo bot:
+
+- `/start` — Greet the user
+- `/help` — Short help message
+- `/menu` — Shows a keyboard example ("Keyboard misol", "Inline misol", send contact)
+- `/inline` — Sends an inline keyboard example (Like / Dislike / Info)
+- `Inline misol` or `Keyboard misol` — You can tap these from the shown keyboard
+- Inline buttons trigger callbacks handled by `@Action` handlers
+
+Note: the project uses `Telegraf` via `nestjs-telegraf`. Ensure `BOT_TOKEN` is set before starting.
+
 ## Run tests
 
 ```bash

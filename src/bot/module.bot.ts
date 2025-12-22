@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
-import { BotUpdate } from './update.bot';
+import { BotService } from './service.bot';
 
 @Module({
-  providers: [BotUpdate],
+  providers: [BotService],
 })
 export class BotModule {}
